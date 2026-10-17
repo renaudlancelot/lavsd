@@ -21,7 +21,7 @@
 getBkg <- function(pos = c(.75, .05), scalem){
     r <- data('emprise',
               package = "lavsd",
-              envir = .GlobalEnv)XS
+              envir = .GlobalEnv)
     e <- raster::extent(get(r))
     rx <- e[2] - e[1]
     x1 <- pos[1]

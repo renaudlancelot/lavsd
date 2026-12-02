@@ -166,6 +166,7 @@ cleansd.lvlbg <- function(data, treated, end = Sys.Date(), ...){
 ##' @export cleansd.lvlov
 ##' @export
 cleansd.lvlov <- function(data, treated, end = Sys.Date(), ...){
+    traps <- lavsd::traps
     myd <- dplyr::select(
                       data,
                       treatment, piege_id, date_releve, n_ini) |>

@@ -1,24 +1,16 @@
 Package: lavsd
-Title: Importation de données pour estimer les densités de moustiques
+Title: What the Package Does (One Line, Title Case)
 Version: 0.0.0.9000
-Authors@R: c(
-    person("Renaud", "Lancelot", , "renaud.lancelot@gmail.com", role = c("aut", "cre")),
-    person(, "Cirad", role = "cph")
-  )
-Description: Ce package rassemble les fonctions pour importer depuis la base de données Laveval les données nécessaires à l'estimation des densités de moustiques et du taux de suppression des populations exposées au programme de LAV.
-License: MIT + file LICENSE
+Authors@R: 
+    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
+Description: What the package does (one paragraph).
+License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
+    license
 Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-Language: fr
-Suggests: 
-    bookdown,
-    knitr,
-    rmarkdown,
-    sp,
-    testthat (>= 3.0.0)
-Config/testthat/edition: 3
 Imports: 
+    aods3,
     cowplot,
     DBI,
     dplyr (>= 0.8),
@@ -36,7 +28,7 @@ Imports:
     magrittr,
     methods,
     missForest,
-    nlme,
+    MuMIn,
     raster,
     rasterVis,
     reshape2,
@@ -46,7 +38,12 @@ Imports:
     stats,
     terra,
     utils
+Suggests: 
+    bookdown,
+    knitr,
+    rmarkdown,
+    sp
+VignetteBuilder: knitr
 Depends: 
     R (>= 3.5)
 LazyData: true
-VignetteBuilder: knitr

@@ -28,6 +28,7 @@ Imports:
 Suggests: 
     bookdown,
     knitr,
+    lattice,
     rmarkdown,
     sp,
     testthat (>= 3.0.0)
